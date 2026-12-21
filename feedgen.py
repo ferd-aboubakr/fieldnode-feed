@@ -85,7 +85,7 @@ def simulate(seed_base: int):
             daily[day] = daily.get(day, 0.0) + litres
             rows.append({"ts": t.isoformat(timespec="seconds"),
                          "flow_lpm": round(flow, 2), "temp_c": round(temp, 1),
-                         "pump": "on" if pump_on else "off"})
+                         "pump": pump_on})
             t += timedelta(minutes=STEP_MIN)
 
         # offline unit: stop the stream mid-way so the app shows a stale last_seen
