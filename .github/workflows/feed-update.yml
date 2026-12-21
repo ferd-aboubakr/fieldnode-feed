@@ -1,0 +1,30 @@
+name: feed-update
+
+# Regenerates the synthetic feed every 15 minutes and commits it.
+# GitHub Pages then serves it — the frontend polls and sees "live" data.
+# One-time setup: Settings → Pages → Deploy from branch: main / root.
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python feedgen.py
+      - name: Commit new feed
+        run: |
+          git config user.name "fieldnode-feed"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "feed refresh $(date -u +%FT%TZ)" || echo "no changes"
+          git push

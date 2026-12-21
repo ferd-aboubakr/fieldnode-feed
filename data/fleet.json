@@ -1,0 +1,88 @@
+{
+ "units": [
+  {
+   "id": "FN-001",
+   "name": "Pépinière Serghioue (démo)",
+   "segment": "Nursery",
+   "crop": "Tomates sous serre",
+   "pump": "Électrique",
+   "source": "Puits communal",
+   "lat": 35.108,
+   "lng": -2.428,
+   "area_ha": 1.2,
+   "installed": "2026-12-21",
+   "current": {
+    "flow_lpm": 8.74,
+    "temp_c": 20.9,
+    "pump": "on",
+    "last_seen": "2026-12-21T11:30:00+00:00",
+    "online": true
+   },
+   "today_l": 3022,
+   "alerts_24h": 1
+  },
+  {
+   "id": "FN-002",
+   "name": "Parcelle raisin Zaio (démo)",
+   "segment": "Raisin de table",
+   "crop": "Raisin",
+   "pump": "Électrique (forage)",
+   "source": "Forage",
+   "lat": 34.262,
+   "lng": -2.924,
+   "area_ha": 3.0,
+   "installed": "2026-12-21",
+   "current": {
+    "flow_lpm": 12.38,
+    "temp_c": 21.6,
+    "pump": "on",
+    "last_seen": "2026-12-21T11:30:00+00:00",
+    "online": true
+   },
+   "today_l": 3880,
+   "alerts_24h": 2
+  },
+  {
+   "id": "FN-003",
+   "name": "Agrumes Berkane (démo)",
+   "segment": "Agrumes",
+   "crop": "Clémentines",
+   "pump": "Électrique",
+   "source": "Périmètre irrigué",
+   "lat": 34.092,
+   "lng": -2.322,
+   "area_ha": 5.5,
+   "installed": "2026-12-21",
+   "current": {
+    "flow_lpm": 15.37,
+    "temp_c": 24.1,
+    "pump": "on",
+    "last_seen": "2026-12-21T11:30:00+00:00",
+    "online": true
+   },
+   "today_l": 5016,
+   "alerts_24h": 0
+  },
+  {
+   "id": "FN-004",
+   "name": "Coopérative Garet (démo)",
+   "segment": "Mixte",
+   "crop": "Céréales + maraîchage",
+   "pump": "Diesel",
+   "source": "Puits partagé",
+   "lat": 33.95,
+   "lng": -2.05,
+   "area_ha": 8.0,
+   "installed": "2026-12-21",
+   "current": {
+    "flow_lpm": 9.67,
+    "temp_c": 23.8,
+    "pump": "on",
+    "last_seen": "2026-12-20T09:30:00+00:00",
+    "online": false
+   },
+   "today_l": 0,
+   "alerts_24h": 0
+  }
+ ]
+}
