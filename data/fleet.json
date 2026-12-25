@@ -12,13 +12,13 @@
    "area_ha": 1.2,
    "installed": "2026-12-21",
    "current": {
-    "flow_lpm": 0.0,
-    "temp_c": 19.4,
-    "pump": false,
-    "last_seen": "2026-12-25T00:59:00+00:00",
+    "flow_lpm": 8.96,
+    "temp_c": 20.0,
+    "pump": true,
+    "last_seen": "2026-12-25T07:31:00+00:00",
     "online": true
    },
-   "today_l": 0,
+   "today_l": 859,
    "alerts_24h": 1
   },
   {
@@ -33,13 +33,13 @@
    "area_ha": 3.0,
    "installed": "2026-12-21",
    "current": {
-    "flow_lpm": 0.0,
-    "temp_c": 20.9,
-    "pump": false,
-    "last_seen": "2026-12-25T00:59:00+00:00",
+    "flow_lpm": 12.03,
+    "temp_c": 21.3,
+    "pump": true,
+    "last_seen": "2026-12-25T07:31:00+00:00",
     "online": true
    },
-   "today_l": 0,
+   "today_l": 1162,
    "alerts_24h": 0
   },
   {
@@ -54,13 +54,13 @@
    "area_ha": 5.5,
    "installed": "2026-12-21",
    "current": {
-    "flow_lpm": 0.0,
-    "temp_c": 22.9,
-    "pump": false,
-    "last_seen": "2026-12-25T00:59:00+00:00",
+    "flow_lpm": 15.16,
+    "temp_c": 22.4,
+    "pump": true,
+    "last_seen": "2026-12-25T07:31:00+00:00",
     "online": true
    },
-   "today_l": 0,
+   "today_l": 1427,
    "alerts_24h": 0
   },
   {
@@ -76,9 +76,9 @@
    "installed": "2026-12-21",
    "current": {
     "flow_lpm": 0.0,
-    "temp_c": 27.6,
+    "temp_c": 21.2,
     "pump": false,
-    "last_seen": "2026-12-23T22:59:00+00:00",
+    "last_seen": "2026-12-24T05:31:00+00:00",
     "online": false
    },
    "today_l": 0,
